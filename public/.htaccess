@@ -1,0 +1,7 @@
+RewriteEngine On
+RewriteRule ^api/(.*)$ index.php [QSA,L]
+RewriteRule ^assets/(.*)$ - [L]
+RewriteRule ^uploads/(.*)$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.html [L]
